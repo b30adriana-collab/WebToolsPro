@@ -197,6 +197,70 @@ export const MEGA_TOOLS_CONFIG = [
   },
   {
     "cat": "Math & Converters",
+    "path": "/mega-8",
+    "name": "Celsius to Fahrenheit",
+    "desc": "Convert °C to °F.",
+    "icon": "Activity",
+    "inputs": [
+      {
+        "id": "v",
+        "label": "°C",
+        "type": "number",
+        "def": 1
+      }
+    ],
+    "computeFuncString": "return (v * 9/5 + 32).toFixed(2) + ' °F';"
+  },
+  {
+    "cat": "Math & Converters",
+    "path": "/mega-9",
+    "name": "Meters to Yards",
+    "desc": "Convert m to yd.",
+    "icon": "Activity",
+    "inputs": [
+      {
+        "id": "v",
+        "label": "m",
+        "type": "number",
+        "def": 1
+      }
+    ],
+    "computeFuncString": "return (v * 1.09361).toFixed(4) + ' yd';"
+  },
+  {
+    "cat": "Math & Converters",
+    "path": "/mega-10",
+    "name": "Yards to Meters",
+    "desc": "Convert yd to m.",
+    "icon": "Activity",
+    "inputs": [
+      {
+        "id": "v",
+        "label": "yd",
+        "type": "number",
+        "def": 1
+      }
+    ],
+    "computeFuncString": "return (v / 1.09361).toFixed(4) + ' m';"
+  },
+  {
+    "cat": "Math & Converters",
+    "path": "/mega-11",
+    "name": "Liters to Gallons",
+    "desc": "Convert l to gal.",
+    "icon": "Activity",
+    "inputs": [
+      {
+        "id": "v",
+        "label": "l",
+        "type": "number",
+        "def": 1
+      }
+    ],
+    "computeFuncString": "return (v * 0.264172).toFixed(4) + ' gal';"
+  },
+  {
+    "cat": "Math & Converters",
     "path": "/mega-12",
     "name": "Gallons to Liters",
     "desc": "Convert gal to l.",
